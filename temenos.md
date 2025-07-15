@@ -1,5 +1,5 @@
 History
-- Born in 2012
+- Born in 2012, Geneva, Switzerland
 - Temenos named #1 core banking provider by IBS Intelligence for 20th year.
 
 
