@@ -26,6 +26,25 @@ Customers
 - evolved from T24, but modernized to be cloud-native, cloud-agnostic, API-first, and AI-enabled
   - The transformation happen in 2012-2019
 
+## Temenos Infinity
+
+
+## Temenos Payments
+
+## Temenos Wealth
+
+## Temenos FCM
+Temenos Financial Crime Mitigation
+- tag: Risk & compliance
+## Temenos LMS
+Temenos Lifecycle Management Suite
+- Lending & account origination
+## Temenos Journey Manager
+Customer onboarding
+## Islamic Banking
+
+## Temenos Analytics
+
 
 # Limit
 - No office in Hongkong
