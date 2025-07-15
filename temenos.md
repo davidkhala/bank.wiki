@@ -27,7 +27,7 @@ Customers
   - The transformation happen in 2012-2019
 
 ## Temenos Infinity
-
+Digital banking front-end
 
 ## Temenos Payments
 
@@ -43,7 +43,7 @@ Temenos Lifecycle Management Suite
 Customer onboarding
 ## Islamic Banking
 
-## Temenos Analytics
+
 
 
 # Limit
