@@ -20,7 +20,12 @@ Customers
 
 ## T24
 - initial release in September 30, 2003
+- built on GLOBUS
 
 ## Temenos Transact
 - evolved from T24, but modernized to be cloud-native, cloud-agnostic, API-first, and AI-enabled
   - The transformation happen in 2012-2019
+
+
+# Limit
+- No office in Hongkong
