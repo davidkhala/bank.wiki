@@ -4,3 +4,7 @@
 
 # China vendor
 [宇信科技](https://www.yusys.com.cn/)
+
+[HSG](https://www.hisunglobal.com/)
+- Hi Sun Global
+- [White paper](https://www.hisunglobal.com/wp-content/uploads/2023/06/HSG-Product-Brochure-2023.pdf)
